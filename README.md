@@ -1,3 +1,9 @@
+# tmux-config
+
+My tmux configuration.
+
+`config` · [bok1c4.com](https://bok1c4.com)
+
 ```tmux
 set -g escape-time 0 
 set-option -s escape-time 0
